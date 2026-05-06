@@ -1,0 +1,10 @@
+export const showEye = require('../../assets/images/view.png');
+export const hideEye = require('../../assets/images/hide.png');
+export const homeIcon = require('../../assets/images/tabIcons/home.png');
+export const homeUnfilled = require('../../assets/images/tabIcons/home_unfilled.png');
+export const menu = require('../../assets/images/tabIcons/menu.png');
+export const menuFilled = require('../../assets/images/tabIcons/menuFilled.png');
+export const dot = require('../../assets/images/tabIcons/dot.png');
+export const dummyUser = require('../../assets/images/dummy-user.png');
+export const plusIcon = require('../../assets/images/plus-icon.png');
+export const sendIcon = require('../../assets/images/send-icon.png');
